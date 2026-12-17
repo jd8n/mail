@@ -1,0 +1,30 @@
+{
+  "name": "@jd8n/mail",
+  "version": "1.0.0",
+  "description": "Sends mail through the Gmail API as a Google Workspace mailbox, with one environment variable per mail domain.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.mjs"
+    }
+  },
+  "files": [
+    "src/*.mjs",
+    "src/index.d.ts",
+    "!src/*.test.mjs"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "prettier": {
+    "printWidth": 100,
+    "singleQuote": true
+  },
+  "license": "UNLICENSED"
+}
