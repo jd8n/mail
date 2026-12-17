@@ -9,9 +9,9 @@
 - This repository is public: never a key, a token or a client's address in it, not even
   in a test.
 - Prettier: 100 width, single quotes.
-- A release changes `version` in `package.json` and gets the tag `v<version>`; a change
-  that breaks a caller is a new major version. The projects pin a tag, so a release
-  reaches none by itself.
+- A release is a commit that changes `version` in `package.json`; add it to the table of
+  `README.md` › Versions in the next commit. A change that breaks a caller is a new major
+  version. The projects pin a release's commit, so a release reaches none by itself.
 
 ## Git
 

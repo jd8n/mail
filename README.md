@@ -11,7 +11,7 @@ No dependencies, no build step: plain ES modules with a TypeScript types file.
 ## Use it
 
 ```sh
-npm install github:jd8n/mail#v1.0.0
+npm install github:jd8n/mail#<commit of the release>
 ```
 
 ```js
@@ -42,10 +42,17 @@ await sendMail({
 
 ## Versions
 
-A release is a Git tag (`v1.0.0`) and the `version` of `package.json`, changed together.
-A project installs one tag and keeps it until it is moved to another, so a release
-reaches no project by itself. To move a project: change the tag in its `package.json`,
-`npm install`, push. Semver: a change that breaks a caller is a new major version.
+A release is a commit that changes `version` in `package.json`; its tag (`v1.0.0`) is
+added on GitHub (Releases › Draft a new release) when one is wanted. A project pins the
+release's full commit id in its `package.json` (`github:jd8n/mail#<commit>`), which,
+unlike a tag, can never be moved, and keeps it until it is moved to another, so a release
+reaches no project by itself. To move a project: change the commit in its
+`package.json`, `npm install`, push. Semver: a change that breaks a caller is a new major
+version.
+
+| Version | Commit                                     |
+| ------- | ------------------------------------------ |
+| 1.0.0   | `e234e8430e062140714d82e7555f77cdf8cc8e13` |
 
 This repository is public, so Vercel and GitHub Actions install it without a login. It
 holds code only, never a key or an address of a client.
